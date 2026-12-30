@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160f24">
+<title>For COCO ♡ — New Year 2027</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
+:root{--ink:#fff7fb;--muted:#d9c6d8;--pink:#ff9ec8;--rose:#f36ca6;--lav:#c5a9ff;--glass:rgba(255,255,255,.075)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#160f24;color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 15% 15%,#492343 0,transparent 38%),radial-gradient(ellipse at 85% 30%,#29204e 0,transparent 40%),linear-gradient(145deg,#130e20,#24152b 55%,#171027)}
+#stars{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;opacity:.55;animation:twinkle 3s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:.15;transform:scale(.45)}}
+header{position:absolute;top:0;left:0;width:100%;padding:22px 7vw;display:flex;justify-content:space-between;align-items:center;z-index:5}
+.brand{font-family:'Playfair Display',serif;letter-spacing:2px;font-size:19px}.brand span{color:var(--pink)}
+.music{border:1px solid #ffffff38;color:white;background:#ffffff12;padding:10px 15px;border-radius:30px;cursor:pointer;font:inherit;font-size:12px;backdrop-filter:blur(12px)}
+section{min-height:100vh;padding:100px 8vw 75px;display:flex;align-items:center;justify-content:center;position:relative}
+.hero{text-align:center;flex-direction:column}
+.eyebrow{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:var(--pink);font-weight:700}
+h1,h2{font-family:'Playfair Display',serif;font-weight:500}
+h1{font-size:clamp(55px,11vw,120px);line-height:.98;margin:24px 0 18px;letter-spacing:-3px}
+h1 em{color:var(--pink);font-weight:500}
+.sub{color:var(--muted);font-size:clamp(14px,2vw,18px);line-height:1.8;max-width:540px;margin:0 auto}
+.glow{position:absolute;width:300px;height:300px;border-radius:50%;background:#ff83c21c;filter:blur(70px);pointer-events:none}
+.btn{display:inline-block;margin-top:35px;padding:15px 25px;border-radius:40px;border:0;background:linear-gradient(120deg,#ff9ec8,#c9a7ff);color:#251329;font-weight:700;font-size:13px;letter-spacing:.4px;cursor:pointer;box-shadow:0 10px 35px #f36ca633;transition:.25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 15px 40px #f36ca655}
+.scroll{margin-top:65px;color:#bda9c0;font-size:10px;letter-spacing:3px}
+.section-inner{width:min(900px,100%);text-align:center}
+h2{font-size:clamp(35px,6vw,60px);margin:13px 0 18px}
+.lead{color:var(--muted);line-height:1.8;max-width:650px;margin:0 auto}
+.card{margin:35px auto 0;max-width:690px;padding:clamp(25px,5vw,48px);background:var(--glass);border:1px solid #ffffff20;border-radius:25px;backdrop-filter:blur(15px);box-shadow:0 20px 70px #0002}
+.card p{font-family:'Playfair Display',serif;font-size:clamp(18px,2.7vw,25px);line-height:1.8;margin:0;color:#fff1f7}
+.card .sign{font-family:'DM Sans',sans-serif;font-size:12px;letter-spacing:2px;color:var(--pink);margin-top:25px}
+.memories{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:35px auto 0;max-width:760px}
+.memory{min-height:220px;border:1px solid #ffffff25;border-radius:17px;background:linear-gradient(145deg,#ffffff12,#ffffff05);overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center}
+.memory img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}
+.memory .placeholder{padding:15px;color:#d8c1d8;font-size:12px;line-height:1.6}
+.memory .caption{position:absolute;bottom:0;left:0;right:0;padding:25px 12px 12px;background:linear-gradient(transparent,#130d20d9);font-size:11px}
+.upload{margin-top:22px;color:#e8d7e8;font-size:12px}.upload input{max-width:240px;color:#cdbbd0;font:inherit;font-size:11px}
+.note{font-size:11px;color:#bda9c0;margin-top:12px}
+.final{min-height:85vh}
+.final h2{font-size:clamp(42px,8vw,82px)}
+.heart{color:var(--pink);display:inline-block;animation:pulse 1.3s infinite}
+@keyframes pulse{50%{transform:scale(1.2)}}
+footer{text-align:center;padding:25px;color:#a993ad;font-size:10px;letter-spacing:1px}
+.hidden{display:none}
+#typed{white-space:pre-wrap}
+@media(max-width:650px){header{padding:18px 6vw}.memories{grid-template-columns:1fr;max-width:330px}.memory{min-height:250px}section{padding-left:7vw;padding-right:7vw}h1{letter-spacing:-1px}}
+</style>
+</head>
+<body>
+<div id="stars"></div>
+<header><div class="brand">little things <span>♡</span></div><button class="music" id="musicBtn" aria-label="Toggle music">♫ Play our little tune</button></header>
+
+<section class="hero" id="home">
+ <div class="glow"></div>
+ <div class="eyebrow">a little something for someone special</div>
+ <h1>Hey, <em>COCO.</em></h1>
+ <p class="sub">A new year is almost here, and before the world gets busy with its resolutions… I wanted to save a little moment just for you.</p>
+ <button class="btn" onclick="document.getElementById('wish').scrollIntoView({behavior:'smooth'})">Open your little surprise <span>♡</span></button>
+ <div class="scroll">SCROLL A LITTLE · 2027</div>
+</section>
+
+<section id="wish">
+ <div class="section-inner">
+  <div class="eyebrow">01 · a new chapter</div>
+  <h2>Happy New Year,<br><em style="color:var(--pink)">COCO!</em> ✨</h2>
+  <p class="lead">Here’s to fresh beginnings, unexpected happiness, tiny wins, big dreams, and a whole lot of reasons to smile.</p>
+  <div class="card"><p>May 2027 be gentle with you. May it bring you moments that feel like sunshine, people who make life lighter, and memories you’ll want to keep forever.</p><div class="sign">A LITTLE WISH, JUST FOR YOU ♡</div></div>
+ </div>
+</section>
+
+<section id="memories">
+ <div class="section-inner">
+  <div class="eyebrow">02 · the little moments</div>
+  <h2>Some moments deserve<br><em style="color:var(--pink)">a forever place.</em></h2>
+  <p class="lead">Add your favourite pictures below and turn this page into a tiny memory corner. The photos stay in your browser; they aren't uploaded anywhere.</p>
+  <div class="memories">
+   <div class="memory"><div class="placeholder">♡<br>your favourite memory<br><small>photo 01</small></div><div class="caption">A moment to keep</div></div>
+   <div class="memory"><div class="placeholder">✧<br>one of those silly days<br><small>photo 02</small></div><div class="caption">A reason to smile</div></div>
+   <div class="memory"><div class="placeholder">☾<br>a memory worth replaying<br><small>photo 03</small></div><div class="caption">One for the scrapbook</div></div>
+  </div>
+  <div class="upload">Choose up to 3 photos: <input id="photos" type="file" accept="image/*" multiple></div>
+  <div class="note">Tip: choose pictures that make you both smile.</div>
+ </div>
+</section>
+
+<section id="letter">
+ <div class="section-inner">
+  <div class="eyebrow">03 · a tiny letter</div>
+  <h2>Three little parts,<br><em style="color:var(--pink)">one big feeling.</em></h2>
+  <p class="lead">Take your time, COCO. This one's from the heart. ♡</p>
+
+  <div class="card letter-part" id="letterPart1">
+   <div class="eyebrow">PART 1 · HOW YOU BECAME MY HAPPINESS</div>
+   <p>COCOOO! ❤️<br><br>
+   Honestly, ever since you came into my life, everything has become so much happier. Pata nahi tumhe realize bhi hai ya nahi, but you've genuinely made my life so much better. You have brought so much happiness into my everyday life, and I'm really grateful that I have you.<br><br>
+   Ab toh tum meri life ka itna important part ban chuki ho ki tumse baat kiye bina din hi complete nahi lagta. Random बातें share karna, stupid jokes, faltu ki bakwaas, tumhe pareshan karna, aur tumhare saath hasna... these little things have become my favourite part of the day. Jab tum nahi hoti ho na, toh honestly kuch achha nahi lagta. I get irritated over the smallest things, and sometimes I don't even feel like doing anything. 😂</p>
+   <div class="sign">A LITTLE ABOUT WHAT YOU MEAN TO ME ♡</div>
+   <button class="btn" onclick="showLetterPart(2)">Continue reading ♡</button>
+  </div>
+
+  <div class="card letter-part hidden" id="letterPart2">
+   <div class="eyebrow">PART 2 · YOU'RE STUCK WITH ME</div>
+   <p>And I KNOW ki main tumhe bahut zyada pareshan karti hoon. Kabhi apni bakwaas se, kabhi stupid questions se, aur kabhi bina kisi reason ke. But sorry, this isn't stopping anytime soon. You're going to have to tolerate me for a lifetime now. 😭❤️<br><br>
+   But jokes apart, ek baat seriously bolni thi. Agar kabhi meri kisi baat se tum hurt hoti ho, toh please mujhe bata dena. Mujhpe chillana, daantna, gussa karna, jo karna hai kar lena, but please don't keep things inside and slowly distance yourself from me.<br><br>
+   And please, kabhi aisa mat sochna ki you're tired of this friendship or that you can't handle me anymore. I know I'm not perfect, and I know kabhi-kabhi main kuch zyada hi kar deti hoon. But I genuinely don't want to become a reason for your sadness.</p>
+   <div class="sign">A LITTLE PROMISE FROM ME ♡</div>
+   <button class="btn" onclick="showLetterPart(3)">One last part ♡</button>
+  </div>
+
+  <div class="card letter-part hidden" id="letterPart3">
+   <div class="eyebrow">PART 3 · A FRIENDSHIP FOR A LIFETIME</div>
+   <p>Main promise toh nahi kar sakti ki kabhi galti nahi hogi, but I can promise that I'll always try to understand you, improve myself and make sure ki meri wajah se tumhe unnecessarily hurt na ho.<br><br>
+   I don't want ki kabhi koi chhoti si misunderstanding ya argument humari friendship ko affect kare. I want us to keep talking, fighting over stupid things, laughing at nonsense, sharing everything and making countless memories.<br><br>
+   Bas ek request hai, COCO. Whatever happens, let's never stop communicating. Agar kuch bura lage toh bol dena, agar gussa aaye toh dikha dena, but don't give up on our friendship without talking to me.<br><br>
+   Thank you for coming into my life and making it so much happier. I genuinely want this friendship to stay forever. Aur haan, tumhari life mein meri pareshani ka quota lifetime ke liye booked hai. No cancellations allowed. 😭<br><br>
+   <strong>Happy New Year, COCOOO! Here's to us, our stupid conversations, endless laughter and a friendship that I hope lasts a lifetime. 🫶🏻❤️</strong></p>
+   <div class="sign">WITH LOTS OF LOVE · ALWAYS ♡</div>
+   <button class="btn" onclick="showLetterPart(1)">Read from the beginning ↻</button>
+  </div>
+ </div>
+</section>
+
+<section class="final">
+ <div class="section-inner">
+  <div class="eyebrow">04 · here's to 2027</div>
+  <h2>Keep shining,<br><em style="color:var(--pink)">COCO.</em></h2>
+  <p class="lead">Whatever this year brings, I hope you never forget how much good you deserve. Here's to more laughter, more adventures, and more beautiful little memories.</p>
+  <div style="font-size:42px;margin-top:30px"><span class="heart">♡</span> ✨ 🥂</div>
+  <p class="eyebrow" style="margin-top:30px">HAPPY NEW YEAR 2027</p>
+  <button class="btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">Back to the beginning ↑</button>
+ </div>
+</section>
+<footer>MADE WITH CARE · JUST FOR COCO · 2027 ♡</footer>
+
+<script>
+// Starry background
+const stars=document.getElementById('stars');
+for(let i=0;i<95;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*3+'s';s.style.animationDuration=(2+Math.random()*4)+'s';stars.appendChild(s)}
+
+// Original, gentle chime melody generated in-browser (no audio file needed).
+let audioCtx=null, musicOn=false, musicTimer=null, noteIndex=0;
+const melody=[523.25,659.25,783.99,659.25,587.33,698.46,880,698.46,523.25,659.25,783.99,1046.5,880,783.99,659.25,587.33];
+function playNote(){
+ if(!musicOn||!audioCtx)return;
+ const now=audioCtx.currentTime, freq=melody[noteIndex%melody.length];noteIndex++;
+ const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();
+ osc.type='sine';osc.frequency.value=freq;
+ gain.gain.setValueAtTime(.0001,now);gain.gain.exponentialRampToValueAtTime(.055,now+.04);gain.gain.exponentialRampToValueAtTime(.0001,now+.55);
+ osc.connect(gain);gain.connect(audioCtx.destination);osc.start(now);osc.stop(now+.58);
+}
+function startMusic(){if(!audioCtx)audioCtx=new(window.AudioContext||window.webkitAudioContext)();audioCtx.resume();musicOn=true;playNote();musicTimer=setInterval(playNote,420);document.getElementById('musicBtn').textContent='♫ Pause the tune'}
+function stopMusic(){musicOn=false;clearInterval(musicTimer);document.getElementById('musicBtn').textContent='♫ Play our little tune'}
+document.getElementById('musicBtn').addEventListener('click',()=>musicOn?stopMusic():startMusic());
+
+// Reveal the letter in three little chapters.
+function showLetterPart(number){
+ document.querySelectorAll('.letter-part').forEach(part=>part.classList.add('hidden'));
+ const current=document.getElementById('letterPart'+number);
+ current.classList.remove('hidden');
+ document.getElementById('letter').scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+// Local photo previews
+document.getElementById('photos').addEventListener('change',e=>{
+ const files=[...e.target.files].slice(0,3),cards=[...document.querySelectorAll('.memory')];
+ files.forEach((file,i)=>{const reader=new FileReader();reader.onload=ev=>{const card=cards[i];let img=card.querySelector('img');if(!img){img=document.createElement('img');card.prepend(img)}img.src=ev.target.result;const placeholder=card.querySelector('.placeholder');if(placeholder)placeholder.remove()};reader.readAsDataURL(file)});
+});
+</script>
+</body>
+</html>
